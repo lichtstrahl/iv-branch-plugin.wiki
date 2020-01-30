@@ -85,6 +85,6 @@ private String mavenVersion;
 # Запуск из Intellij IDEA
 Существует два способа для правильной работы плагина:
 1. Запуск проекта не как Spring или Java, а как MAven-проекта.
-2. Отредактировать Spring Boot конфигурацию, добавив в раздел **Before launch** (в самом низу) запуск iv-branch:version 
+2. Отредактировать Spring Boot конфигурацию (Run/Debug configuration), добавив в раздел **Before launch** (в самом низу) запуск iv-branch:version 
 Показано [здесь](https://drive.google.com/open?id=1GuD-lbobj5g6JsysBDrg4JV3i0RWP6SU) 
 
