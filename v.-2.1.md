@@ -78,5 +78,13 @@
 @Value("${plugin.iv.mavenVersion}")
 private String mavenVersion;
 ```
-Результат: `Exit: ...PluginController.getProperty() with result = <200 OK,0.0.0-maven-plugin,{}>`  
+[Результат](https://drive.google.com/open?id=1n-Gu_qdnPZS3oCsQr2g6vopT7ipMhFSD)
 К версии, указанной в maven-property добавилось имя текущей ветки в git-репозитории.
+Поскольку успех работы напрямую зависит от порядка выполнения целей в maven, то при запуске из **Intellij IDEA** потребуется изменить конфигурацию запуска. При сборке web-архива через **maven:package** всё сработает отлично без дополнительных изменений.
+
+# Запуск из Intellij IDEA
+Существует два способа для правильной работы плагина:
+1. Запуск проекта не как Spring или Java, а как MAven-проекта.
+2. Отредактировать Spring Boot конфигурацию, добавив в раздел **Before launch** (в самом низу) запуск iv-branch:version 
+Показано [здесь](https://drive.google.com/open?id=1GuD-lbobj5g6JsysBDrg4JV3i0RWP6SU) 
+
