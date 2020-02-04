@@ -27,5 +27,5 @@
 Если действия, описанные в последнем пункте [документации](https://github.com/lichtstrahl/iv-branch-plugin/wiki/v.-2.1) к версии **2.1** не сработали, то существует альтернативный способ отредактировать конфигурацию. Вместо команды build следует указать maven-команду **compile**, которая будет учитывать последовательность фаз, указанную нами в **pom.xml**  
 Выглядеть это будет [так](https://drive.google.com/open?id=13_0Su3my6YkT98xkYJhIWP-9Vb6KO6ke)  
 Пример результата после запуска [здесь](https://drive.google.com/file/d/1uSJgNLmWCF1NBb-DMr6QNdGturFBmNw2/view?usp=sharing)  
-При возникновении проблем следует **пересоздать** конфигурацию запуска Run/Debug configuration в Intellij IDEA
+
  
